@@ -17,11 +17,16 @@
  * limitations under the License.
  *
  */
+import Footer from '@/components/footer';
+import Navbar from '@/components/navbar';
+import LandingPage from '@/sections/landing';
 
 export default function Home() {
   return (
-    <main>
-      <h1>System Contract Dapp Playground</h1>
+    <main className="bg-primary overflow-hidden relative h-screen flex flex-col">
+      <Navbar />
+      <LandingPage />
+      <Footer />
     </main>
   );
 }
