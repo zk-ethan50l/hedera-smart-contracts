@@ -20,7 +20,7 @@
 
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
-import { isProtectedRoute } from './utils/helpers';
+import { isProtectedRoute } from './utils/common/helpers';
 
 export async function middleware(request: NextRequest) {
   const isConnected = request.cookies.get('_isConnected')?.value;
